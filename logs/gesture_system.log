@@ -1,0 +1,434 @@
+23:29:44 [INFO    ] root — ==================================================
+23:29:44 [INFO    ] root —   AI Gesture-Controlled PC System  
+23:29:44 [INFO    ] root — ==================================================
+23:29:44 [INFO    ] root — Mode       : full
+23:29:44 [INFO    ] root — Camera     : 0
+23:29:44 [INFO    ] root — Debug      : False
+23:29:44 [INFO    ] root — Sensitivity: 1.0
+23:29:44 [INFO    ] root — Press  Q  in the camera window to quit.
+23:29:44 [INFO    ] root — ==================================================
+23:30:46 [INFO    ] root — ==================================================
+23:30:46 [INFO    ] root —   AI Gesture-Controlled PC System  
+23:30:46 [INFO    ] root — ==================================================
+23:30:46 [INFO    ] root — Mode       : full
+23:30:46 [INFO    ] root — Camera     : 0
+23:30:46 [INFO    ] root — Debug      : False
+23:30:46 [INFO    ] root — Sensitivity: 1.0
+23:30:46 [INFO    ] root — Press  Q  in the camera window to quit.
+23:30:46 [INFO    ] root — ==================================================
+23:33:13 [INFO    ] root — ==================================================
+23:33:13 [INFO    ] root —   AI Gesture-Controlled PC System  
+23:33:13 [INFO    ] root — ==================================================
+23:33:13 [INFO    ] root — Mode       : full
+23:33:13 [INFO    ] root — Camera     : 0
+23:33:13 [INFO    ] root — Debug      : True
+23:33:13 [INFO    ] root — Sensitivity: 1.0
+23:33:13 [INFO    ] root — Press  Q  in the camera window to quit.
+23:33:13 [INFO    ] root — ==================================================
+23:34:24 [INFO    ] root — ==================================================
+23:34:24 [INFO    ] root —   AI Gesture-Controlled PC System  
+23:34:24 [INFO    ] root — ==================================================
+23:34:24 [INFO    ] root — Mode       : full
+23:34:24 [INFO    ] root — Camera     : 0
+23:34:24 [INFO    ] root — Debug      : True
+23:34:24 [INFO    ] root — Sensitivity: 1.0
+23:34:24 [INFO    ] root — Press  Q  in the camera window to quit.
+23:34:24 [INFO    ] root — ==================================================
+23:51:17 [INFO    ] root — ==================================================
+23:51:17 [INFO    ] root —   AI Gesture-Controlled PC System  
+23:51:17 [INFO    ] root — ==================================================
+23:51:17 [INFO    ] root — Mode       : full
+23:51:17 [INFO    ] root — Camera     : 0
+23:51:17 [INFO    ] root — Debug      : True
+23:51:17 [INFO    ] root — Sensitivity: 1.0
+23:51:17 [INFO    ] root — Press  Q  in the camera window to quit.
+23:51:17 [INFO    ] root — ==================================================
+23:56:02 [INFO    ] root — ==================================================
+23:56:02 [INFO    ] root —   AI Gesture-Controlled PC System  
+23:56:02 [INFO    ] root — ==================================================
+23:56:02 [INFO    ] root — Mode       : full
+23:56:02 [INFO    ] root — Camera     : 0
+23:56:02 [INFO    ] root — Debug      : True
+23:56:02 [INFO    ] root — Sensitivity: 1.0
+23:56:02 [INFO    ] root — Press  Q  in the camera window to quit.
+23:56:02 [INFO    ] root — ==================================================
+23:58:01 [INFO    ] root — ==================================================
+23:58:01 [INFO    ] root —   AI Gesture-Controlled PC System  
+23:58:01 [INFO    ] root — ==================================================
+23:58:01 [INFO    ] root — Mode       : full
+23:58:01 [INFO    ] root — Camera     : 0
+23:58:01 [INFO    ] root — Debug      : True
+23:58:01 [INFO    ] root — Sensitivity: 1.0
+23:58:01 [INFO    ] root — Press  Q  in the camera window to quit.
+23:58:01 [INFO    ] root — ==================================================
+23:58:01 [INFO    ] src.hand_tracker — MediaPipe Hands initialised.
+23:58:01 [INFO    ] src.action_dispatcher — Screen: 1920×1200
+23:58:01 [INFO    ] src.action_dispatcher — Dispatcher ready. Mode: full
+23:58:01 [INFO    ] src.gesture_engine — Camera 0 opened at 640×480
+23:58:01 [INFO    ] src.gesture_engine — Capture loop started.
+23:58:04 [INFO    ] src.gesture_engine — Resources released.
+23:58:04 [INFO    ] root — Goodbye.
+00:03:31 [INFO    ] root — ==================================================
+00:03:31 [INFO    ] root —   AI Gesture-Controlled PC System  
+00:03:31 [INFO    ] root — ==================================================
+00:03:31 [INFO    ] root — Mode       : full
+00:03:31 [INFO    ] root — Camera     : 0
+00:03:31 [INFO    ] root — Debug      : True
+00:03:31 [INFO    ] root — Sensitivity: 1.0
+00:03:31 [INFO    ] root — Press  Q  in the camera window to quit.
+00:03:31 [INFO    ] root — ==================================================
+00:06:42 [INFO    ] root — ==================================================
+00:06:42 [INFO    ] root —   AI Gesture-Controlled PC System  
+00:06:42 [INFO    ] root — ==================================================
+00:06:42 [INFO    ] root — Mode       : full
+00:06:42 [INFO    ] root — Camera     : 0
+00:06:42 [INFO    ] root — Debug      : True
+00:06:42 [INFO    ] root — Sensitivity: 1.0
+00:06:42 [INFO    ] root — Press  Q  in the camera window to quit.
+00:06:42 [INFO    ] root — ==================================================
+00:06:42 [INFO    ] src.hand_tracker — MediaPipe Hands initialised.
+00:06:42 [INFO    ] src.action_dispatcher — Screen: 1920×1200
+00:06:42 [INFO    ] src.action_dispatcher — Dispatcher ready. Mode: full
+00:06:42 [INFO    ] src.gesture_engine — Camera 0 opened at 640×480
+00:06:42 [INFO    ] src.gesture_engine — Capture loop started.
+00:06:45 [DEBUG   ] src.action_dispatcher — Click fired.
+00:06:46 [DEBUG   ] src.action_dispatcher — Click fired.
+00:06:46 [DEBUG   ] src.action_dispatcher — Click fired.
+00:06:47 [DEBUG   ] src.action_dispatcher — Click fired.
+00:06:47 [DEBUG   ] src.action_dispatcher — Space (pause) fired.
+00:06:48 [DEBUG   ] src.action_dispatcher — Volume up (5%)
+00:06:48 [DEBUG   ] src.action_dispatcher — Space (pause) fired.
+00:06:49 [DEBUG   ] src.action_dispatcher — Space (pause) fired.
+00:06:50 [DEBUG   ] src.action_dispatcher — Space (pause) fired.
+00:06:51 [DEBUG   ] src.action_dispatcher — Volume up (5%)
+00:06:51 [DEBUG   ] src.action_dispatcher — Click fired.
+00:06:52 [DEBUG   ] src.action_dispatcher — Click fired.
+00:06:52 [DEBUG   ] src.action_dispatcher — Space (pause) fired.
+00:06:53 [DEBUG   ] src.action_dispatcher — Space (pause) fired.
+00:06:54 [DEBUG   ] src.action_dispatcher — Volume up (5%)
+00:06:55 [DEBUG   ] src.action_dispatcher — Volume up (5%)
+00:06:55 [DEBUG   ] src.action_dispatcher — Volume up (5%)
+00:06:55 [DEBUG   ] src.action_dispatcher — Volume up (5%)
+00:06:56 [DEBUG   ] src.action_dispatcher — Volume up (5%)
+00:06:56 [DEBUG   ] src.action_dispatcher — Volume up (5%)
+00:06:56 [DEBUG   ] src.action_dispatcher — Volume up (5%)
+00:06:57 [DEBUG   ] src.action_dispatcher — Volume up (5%)
+00:06:57 [DEBUG   ] src.action_dispatcher — Volume up (5%)
+00:06:57 [DEBUG   ] src.action_dispatcher — Space (pause) fired.
+00:06:58 [DEBUG   ] src.action_dispatcher — Space (pause) fired.
+00:06:59 [DEBUG   ] src.action_dispatcher — Volume up (5%)
+00:06:59 [DEBUG   ] src.action_dispatcher — Volume up (5%)
+00:06:59 [DEBUG   ] src.action_dispatcher — Volume up (5%)
+00:07:00 [DEBUG   ] src.action_dispatcher — Volume up (5%)
+00:07:00 [DEBUG   ] src.action_dispatcher — Volume up (5%)
+00:07:00 [DEBUG   ] src.action_dispatcher — Volume up (5%)
+00:07:01 [DEBUG   ] src.action_dispatcher — Volume up (5%)
+00:07:02 [DEBUG   ] src.action_dispatcher — Media: prev
+00:07:14 [DEBUG   ] src.action_dispatcher — Space (pause) fired.
+00:07:15 [DEBUG   ] src.action_dispatcher — Space (pause) fired.
+00:07:16 [DEBUG   ] src.action_dispatcher — Space (pause) fired.
+00:07:17 [DEBUG   ] src.action_dispatcher — Space (pause) fired.
+00:07:18 [DEBUG   ] src.action_dispatcher — Space (pause) fired.
+00:07:19 [DEBUG   ] src.action_dispatcher — Space (pause) fired.
+00:07:19 [DEBUG   ] src.action_dispatcher — Click fired.
+00:07:20 [DEBUG   ] src.action_dispatcher — Click fired.
+00:07:20 [DEBUG   ] src.action_dispatcher — Click fired.
+00:07:21 [DEBUG   ] src.action_dispatcher — Click fired.
+00:07:21 [DEBUG   ] src.action_dispatcher — Space (pause) fired.
+00:07:22 [DEBUG   ] src.action_dispatcher — Click fired.
+00:07:22 [DEBUG   ] src.action_dispatcher — Click fired.
+00:07:23 [DEBUG   ] src.action_dispatcher — Space (pause) fired.
+00:07:24 [DEBUG   ] src.action_dispatcher — Space (pause) fired.
+00:07:25 [DEBUG   ] src.action_dispatcher — Space (pause) fired.
+00:07:26 [DEBUG   ] src.action_dispatcher — Space (pause) fired.
+00:07:27 [DEBUG   ] src.action_dispatcher — Space (pause) fired.
+00:07:28 [DEBUG   ] src.action_dispatcher — Space (pause) fired.
+00:07:39 [DEBUG   ] screen_brightness_control — brightness set request display None with method None
+00:07:39 [DEBUG   ] screen_brightness_control.helpers.__Cache_2409806255808 — 'windows_monitors_info_raw' not present in cache
+00:07:39 [WARNING ] screen_brightness_control.windows — exception parsing edid str for DISPLAY\LEN9125\5&23a9ee9&0&UID256_0 - EDIDParseError: parsed EDID returned invalid display name
+00:07:39 [DEBUG   ] screen_brightness_control.helpers.__Cache_2409806255808 — cache set 'windows_monitors_info_raw', expires=1
+00:07:39 [DEBUG   ] screen_brightness_control — brightness set request display None with method None
+00:07:39 [DEBUG   ] screen_brightness_control — brightness set request display None with method None
+00:07:39 [DEBUG   ] screen_brightness_control — brightness set request display None with method None
+00:07:40 [DEBUG   ] screen_brightness_control — brightness set request display None with method None
+00:07:40 [DEBUG   ] screen_brightness_control — brightness set request display None with method None
+00:07:40 [DEBUG   ] screen_brightness_control — brightness set request display None with method None
+00:07:40 [DEBUG   ] screen_brightness_control.helpers.__Cache_2409806255808 — delete expired key windows_monitors_info_raw
+00:07:40 [DEBUG   ] screen_brightness_control.helpers.__Cache_2409806255808 — 'windows_monitors_info_raw' not present in cache
+00:07:40 [WARNING ] screen_brightness_control.windows — exception parsing edid str for DISPLAY\LEN9125\5&23a9ee9&0&UID256_0 - EDIDParseError: parsed EDID returned invalid display name
+00:07:40 [DEBUG   ] screen_brightness_control.helpers.__Cache_2409806255808 — cache set 'windows_monitors_info_raw', expires=1
+00:07:41 [DEBUG   ] screen_brightness_control — brightness set request display None with method None
+00:07:41 [DEBUG   ] screen_brightness_control — brightness set request display None with method None
+00:07:41 [DEBUG   ] screen_brightness_control — brightness set request display None with method None
+00:07:42 [DEBUG   ] screen_brightness_control — brightness set request display None with method None
+00:07:42 [DEBUG   ] screen_brightness_control.helpers.__Cache_2409806255808 — delete expired key windows_monitors_info_raw
+00:07:42 [DEBUG   ] screen_brightness_control.helpers.__Cache_2409806255808 — 'windows_monitors_info_raw' not present in cache
+00:07:42 [WARNING ] screen_brightness_control.windows — exception parsing edid str for DISPLAY\LEN9125\5&23a9ee9&0&UID256_0 - EDIDParseError: parsed EDID returned invalid display name
+00:07:42 [DEBUG   ] screen_brightness_control.helpers.__Cache_2409806255808 — cache set 'windows_monitors_info_raw', expires=1
+00:07:43 [DEBUG   ] screen_brightness_control — brightness set request display None with method None
+00:07:43 [DEBUG   ] screen_brightness_control — brightness set request display None with method None
+00:07:43 [DEBUG   ] screen_brightness_control — brightness set request display None with method None
+00:07:43 [DEBUG   ] screen_brightness_control — brightness set request display None with method None
+00:07:43 [DEBUG   ] screen_brightness_control.helpers.__Cache_2409806255808 — delete expired key windows_monitors_info_raw
+00:07:43 [DEBUG   ] screen_brightness_control.helpers.__Cache_2409806255808 — 'windows_monitors_info_raw' not present in cache
+00:07:43 [WARNING ] screen_brightness_control.windows — exception parsing edid str for DISPLAY\LEN9125\5&23a9ee9&0&UID256_0 - EDIDParseError: parsed EDID returned invalid display name
+00:07:43 [DEBUG   ] screen_brightness_control.helpers.__Cache_2409806255808 — cache set 'windows_monitors_info_raw', expires=1
+00:07:44 [DEBUG   ] screen_brightness_control — brightness set request display None with method None
+00:07:45 [DEBUG   ] src.action_dispatcher — Media: prev
+00:07:50 [DEBUG   ] src.action_dispatcher — Space (pause) fired.
+00:07:57 [DEBUG   ] screen_brightness_control — brightness set request display None with method None
+00:07:57 [DEBUG   ] screen_brightness_control.helpers.__Cache_2409806255808 — delete expired key windows_monitors_info_raw
+00:07:57 [DEBUG   ] screen_brightness_control.helpers.__Cache_2409806255808 — 'windows_monitors_info_raw' not present in cache
+00:07:57 [WARNING ] screen_brightness_control.windows — exception parsing edid str for DISPLAY\LEN9125\5&23a9ee9&0&UID256_0 - EDIDParseError: parsed EDID returned invalid display name
+00:07:57 [DEBUG   ] screen_brightness_control.helpers.__Cache_2409806255808 — cache set 'windows_monitors_info_raw', expires=1
+00:07:57 [DEBUG   ] screen_brightness_control — brightness set request display None with method None
+00:07:58 [DEBUG   ] screen_brightness_control — brightness set request display None with method None
+00:07:58 [DEBUG   ] screen_brightness_control — brightness set request display None with method None
+00:07:58 [DEBUG   ] screen_brightness_control — brightness set request display None with method None
+00:07:58 [DEBUG   ] screen_brightness_control — brightness set request display None with method None
+00:07:58 [DEBUG   ] screen_brightness_control.helpers.__Cache_2409806255808 — delete expired key windows_monitors_info_raw
+00:07:58 [DEBUG   ] screen_brightness_control.helpers.__Cache_2409806255808 — 'windows_monitors_info_raw' not present in cache
+00:07:58 [WARNING ] screen_brightness_control.windows — exception parsing edid str for DISPLAY\LEN9125\5&23a9ee9&0&UID256_0 - EDIDParseError: parsed EDID returned invalid display name
+00:07:58 [DEBUG   ] screen_brightness_control.helpers.__Cache_2409806255808 — cache set 'windows_monitors_info_raw', expires=1
+00:07:58 [DEBUG   ] screen_brightness_control — brightness set request display None with method None
+00:07:59 [DEBUG   ] screen_brightness_control — brightness set request display None with method None
+00:07:59 [DEBUG   ] screen_brightness_control — brightness set request display None with method None
+00:07:59 [DEBUG   ] screen_brightness_control — brightness set request display None with method None
+00:07:59 [DEBUG   ] screen_brightness_control — brightness set request display None with method None
+00:07:59 [DEBUG   ] screen_brightness_control.helpers.__Cache_2409806255808 — delete expired key windows_monitors_info_raw
+00:07:59 [DEBUG   ] screen_brightness_control.helpers.__Cache_2409806255808 — 'windows_monitors_info_raw' not present in cache
+00:07:59 [WARNING ] screen_brightness_control.windows — exception parsing edid str for DISPLAY\LEN9125\5&23a9ee9&0&UID256_0 - EDIDParseError: parsed EDID returned invalid display name
+00:07:59 [DEBUG   ] screen_brightness_control.helpers.__Cache_2409806255808 — cache set 'windows_monitors_info_raw', expires=1
+00:08:00 [DEBUG   ] screen_brightness_control — brightness set request display None with method None
+00:08:00 [DEBUG   ] screen_brightness_control — brightness set request display None with method None
+00:08:00 [DEBUG   ] screen_brightness_control — brightness set request display None with method None
+00:08:00 [DEBUG   ] screen_brightness_control — brightness set request display None with method None
+00:08:00 [DEBUG   ] screen_brightness_control — brightness set request display None with method None
+00:08:00 [DEBUG   ] screen_brightness_control.helpers.__Cache_2409806255808 — delete expired key windows_monitors_info_raw
+00:08:00 [DEBUG   ] screen_brightness_control.helpers.__Cache_2409806255808 — 'windows_monitors_info_raw' not present in cache
+00:08:00 [WARNING ] screen_brightness_control.windows — exception parsing edid str for DISPLAY\LEN9125\5&23a9ee9&0&UID256_0 - EDIDParseError: parsed EDID returned invalid display name
+00:08:00 [DEBUG   ] screen_brightness_control.helpers.__Cache_2409806255808 — cache set 'windows_monitors_info_raw', expires=1
+00:08:01 [DEBUG   ] screen_brightness_control — brightness set request display None with method None
+00:08:01 [DEBUG   ] screen_brightness_control — brightness set request display None with method None
+00:08:01 [DEBUG   ] screen_brightness_control — brightness set request display None with method None
+00:08:01 [DEBUG   ] screen_brightness_control — brightness set request display None with method None
+00:08:01 [DEBUG   ] screen_brightness_control — brightness set request display None with method None
+00:08:02 [DEBUG   ] src.action_dispatcher — Media: prev
+00:08:09 [DEBUG   ] src.action_dispatcher — Space (pause) fired.
+00:08:10 [DEBUG   ] src.action_dispatcher — Space (pause) fired.
+00:08:11 [DEBUG   ] src.action_dispatcher — Click fired.
+00:08:12 [DEBUG   ] src.action_dispatcher — Click fired.
+00:08:16 [DEBUG   ] src.action_dispatcher — Click fired.
+00:08:16 [DEBUG   ] src.action_dispatcher — Click fired.
+00:08:23 [DEBUG   ] src.action_dispatcher — Space (pause) fired.
+00:08:23 [DEBUG   ] src.action_dispatcher — Click fired.
+00:08:23 [DEBUG   ] src.action_dispatcher — Click fired.
+00:08:24 [DEBUG   ] src.action_dispatcher — Space (pause) fired.
+00:08:24 [DEBUG   ] src.action_dispatcher — Volume up (5%)
+00:08:25 [DEBUG   ] src.action_dispatcher — Volume up (5%)
+00:08:25 [DEBUG   ] src.action_dispatcher — Volume up (5%)
+00:08:25 [DEBUG   ] src.action_dispatcher — Volume up (5%)
+00:08:26 [DEBUG   ] src.action_dispatcher — Volume up (5%)
+00:08:26 [DEBUG   ] src.action_dispatcher — Volume up (5%)
+00:08:26 [DEBUG   ] src.action_dispatcher — Volume up (5%)
+00:08:27 [DEBUG   ] src.action_dispatcher — Volume up (5%)
+00:08:27 [DEBUG   ] src.action_dispatcher — Volume up (5%)
+00:08:28 [DEBUG   ] src.action_dispatcher — Volume up (5%)
+00:08:28 [DEBUG   ] src.action_dispatcher — Volume up (5%)
+00:08:29 [DEBUG   ] src.action_dispatcher — Volume up (5%)
+00:08:29 [DEBUG   ] src.action_dispatcher — Click fired.
+00:08:29 [DEBUG   ] src.action_dispatcher — Click fired.
+00:08:30 [DEBUG   ] src.action_dispatcher — Click fired.
+00:08:30 [DEBUG   ] src.action_dispatcher — Click fired.
+00:08:31 [DEBUG   ] src.action_dispatcher — Click fired.
+00:08:31 [DEBUG   ] src.action_dispatcher — Click fired.
+00:08:32 [DEBUG   ] src.action_dispatcher — Click fired.
+00:08:33 [DEBUG   ] src.action_dispatcher — Click fired.
+00:08:33 [DEBUG   ] src.action_dispatcher — Click fired.
+00:08:34 [DEBUG   ] src.action_dispatcher — Space (pause) fired.
+00:08:34 [DEBUG   ] src.action_dispatcher — Click fired.
+00:08:34 [DEBUG   ] src.action_dispatcher — Click fired.
+00:08:35 [DEBUG   ] src.action_dispatcher — Click fired.
+00:08:35 [DEBUG   ] src.action_dispatcher — Click fired.
+00:08:36 [DEBUG   ] src.action_dispatcher — Click fired.
+00:08:37 [DEBUG   ] src.action_dispatcher — Volume up (5%)
+00:08:37 [DEBUG   ] src.action_dispatcher — Volume down (-5%)
+00:08:37 [DEBUG   ] src.action_dispatcher — Volume up (5%)
+00:08:38 [DEBUG   ] src.action_dispatcher — Click fired.
+00:08:39 [DEBUG   ] src.action_dispatcher — Media: prev
+00:09:21 [DEBUG   ] src.action_dispatcher — Volume up (5%)
+00:09:21 [DEBUG   ] src.action_dispatcher — Volume up (5%)
+00:09:21 [DEBUG   ] src.action_dispatcher — Volume up (5%)
+00:09:22 [DEBUG   ] src.action_dispatcher — Volume up (5%)
+00:09:22 [DEBUG   ] src.action_dispatcher — Volume up (5%)
+00:09:22 [DEBUG   ] src.action_dispatcher — Volume up (5%)
+00:09:23 [DEBUG   ] src.action_dispatcher — Volume up (5%)
+00:09:23 [DEBUG   ] src.action_dispatcher — Volume up (5%)
+00:09:23 [DEBUG   ] src.action_dispatcher — Volume up (5%)
+00:09:24 [DEBUG   ] src.action_dispatcher — Volume up (5%)
+00:09:24 [DEBUG   ] src.action_dispatcher — Volume up (5%)
+00:09:25 [DEBUG   ] src.action_dispatcher — Space (pause) fired.
+00:09:26 [DEBUG   ] src.action_dispatcher — Space (pause) fired.
+00:09:27 [DEBUG   ] src.action_dispatcher — Space (pause) fired.
+00:09:28 [DEBUG   ] src.action_dispatcher — Click fired.
+00:09:28 [DEBUG   ] src.action_dispatcher — Volume up (5%)
+00:09:28 [DEBUG   ] src.action_dispatcher — Space (pause) fired.
+00:09:30 [DEBUG   ] src.action_dispatcher — Click fired.
+00:09:30 [DEBUG   ] src.action_dispatcher — Click fired.
+00:09:30 [DEBUG   ] src.action_dispatcher — Space (pause) fired.
+00:09:31 [DEBUG   ] src.action_dispatcher — Click fired.
+00:09:32 [DEBUG   ] src.action_dispatcher — Click fired.
+00:09:32 [DEBUG   ] src.action_dispatcher — Click fired.
+00:09:34 [DEBUG   ] screen_brightness_control — brightness set request display None with method None
+00:09:34 [DEBUG   ] screen_brightness_control.helpers.__Cache_2409806255808 — delete expired key windows_monitors_info_raw
+00:09:34 [DEBUG   ] screen_brightness_control.helpers.__Cache_2409806255808 — 'windows_monitors_info_raw' not present in cache
+00:09:34 [WARNING ] screen_brightness_control.windows — exception parsing edid str for DISPLAY\LEN9125\5&23a9ee9&0&UID256_0 - EDIDParseError: parsed EDID returned invalid display name
+00:09:34 [DEBUG   ] screen_brightness_control.helpers.__Cache_2409806255808 — cache set 'windows_monitors_info_raw', expires=1
+00:09:34 [DEBUG   ] screen_brightness_control — brightness set request display None with method None
+00:09:35 [DEBUG   ] screen_brightness_control — brightness set request display None with method None
+00:09:35 [DEBUG   ] screen_brightness_control — brightness set request display None with method None
+00:09:35 [DEBUG   ] screen_brightness_control — brightness set request display None with method None
+00:09:35 [DEBUG   ] screen_brightness_control.helpers.__Cache_2409806255808 — delete expired key windows_monitors_info_raw
+00:09:35 [DEBUG   ] screen_brightness_control.helpers.__Cache_2409806255808 — 'windows_monitors_info_raw' not present in cache
+00:09:35 [WARNING ] screen_brightness_control.windows — exception parsing edid str for DISPLAY\LEN9125\5&23a9ee9&0&UID256_0 - EDIDParseError: parsed EDID returned invalid display name
+00:09:35 [DEBUG   ] screen_brightness_control.helpers.__Cache_2409806255808 — cache set 'windows_monitors_info_raw', expires=1
+00:09:35 [DEBUG   ] screen_brightness_control — brightness set request display None with method None
+00:09:35 [DEBUG   ] screen_brightness_control — brightness set request display None with method None
+00:09:36 [DEBUG   ] screen_brightness_control — brightness set request display None with method None
+00:09:36 [DEBUG   ] screen_brightness_control — brightness set request display None with method None
+00:09:36 [DEBUG   ] screen_brightness_control — brightness set request display None with method None
+00:09:36 [DEBUG   ] screen_brightness_control.helpers.__Cache_2409806255808 — delete expired key windows_monitors_info_raw
+00:09:36 [DEBUG   ] screen_brightness_control.helpers.__Cache_2409806255808 — 'windows_monitors_info_raw' not present in cache
+00:09:36 [WARNING ] screen_brightness_control.windows — exception parsing edid str for DISPLAY\LEN9125\5&23a9ee9&0&UID256_0 - EDIDParseError: parsed EDID returned invalid display name
+00:09:36 [DEBUG   ] screen_brightness_control.helpers.__Cache_2409806255808 — cache set 'windows_monitors_info_raw', expires=1
+00:09:36 [DEBUG   ] screen_brightness_control — brightness set request display None with method None
+00:09:37 [DEBUG   ] src.action_dispatcher — Media: prev
+00:09:44 [DEBUG   ] src.action_dispatcher — Space (pause) fired.
+00:09:45 [DEBUG   ] src.action_dispatcher — Space (pause) fired.
+00:09:46 [DEBUG   ] src.action_dispatcher — Space (pause) fired.
+00:09:46 [DEBUG   ] src.action_dispatcher — Volume up (5%)
+00:09:47 [DEBUG   ] src.action_dispatcher — Volume up (5%)
+00:09:48 [DEBUG   ] src.action_dispatcher — Volume up (5%)
+00:09:49 [DEBUG   ] src.action_dispatcher — Volume up (5%)
+00:09:49 [DEBUG   ] src.action_dispatcher — Space (pause) fired.
+00:09:50 [DEBUG   ] src.action_dispatcher — Volume up (5%)
+00:09:51 [DEBUG   ] src.action_dispatcher — Volume up (5%)
+00:09:51 [DEBUG   ] src.action_dispatcher — Volume up (5%)
+00:09:51 [DEBUG   ] src.action_dispatcher — Volume up (5%)
+00:09:51 [DEBUG   ] src.action_dispatcher — Volume up (5%)
+00:09:52 [DEBUG   ] src.action_dispatcher — Volume up (5%)
+00:09:52 [DEBUG   ] src.action_dispatcher — Volume up (5%)
+00:09:52 [DEBUG   ] src.action_dispatcher — Volume up (5%)
+00:09:53 [DEBUG   ] src.action_dispatcher — Volume down (-5%)
+00:09:53 [DEBUG   ] src.action_dispatcher — Volume down (-5%)
+00:09:53 [DEBUG   ] src.action_dispatcher — Volume down (-5%)
+00:09:54 [DEBUG   ] src.action_dispatcher — Volume down (-5%)
+00:09:54 [DEBUG   ] src.action_dispatcher — Volume down (-5%)
+00:09:54 [DEBUG   ] src.action_dispatcher — Volume down (-5%)
+00:09:55 [DEBUG   ] src.action_dispatcher — Volume down (-5%)
+00:09:55 [DEBUG   ] src.action_dispatcher — Volume down (-5%)
+00:09:55 [DEBUG   ] src.action_dispatcher — Volume down (-5%)
+00:09:56 [DEBUG   ] src.action_dispatcher — Volume down (-5%)
+00:09:56 [DEBUG   ] src.action_dispatcher — Volume down (-5%)
+00:09:56 [DEBUG   ] src.action_dispatcher — Volume down (-5%)
+00:09:57 [DEBUG   ] src.action_dispatcher — Volume up (5%)
+00:09:57 [DEBUG   ] src.action_dispatcher — Volume up (5%)
+00:09:58 [DEBUG   ] src.action_dispatcher — Volume up (5%)
+00:09:58 [DEBUG   ] src.action_dispatcher — Volume up (5%)
+00:09:58 [DEBUG   ] src.action_dispatcher — Volume up (5%)
+00:09:58 [DEBUG   ] src.action_dispatcher — Volume up (5%)
+00:09:59 [DEBUG   ] src.action_dispatcher — Volume up (5%)
+00:09:59 [DEBUG   ] src.action_dispatcher — Volume up (5%)
+00:09:59 [DEBUG   ] src.action_dispatcher — Volume up (5%)
+00:10:00 [DEBUG   ] src.action_dispatcher — Space (pause) fired.
+00:10:02 [DEBUG   ] src.action_dispatcher — Media: prev
+00:10:18 [INFO    ] src.gesture_engine — Resources released.
+00:10:18 [INFO    ] root — Goodbye.
+00:13:31 [INFO    ] root — ==================================================
+00:13:31 [INFO    ] root —   AI Gesture-Controlled PC System  
+00:13:31 [INFO    ] root — ==================================================
+00:13:31 [INFO    ] root — Mode       : full
+00:13:31 [INFO    ] root — Camera     : 0
+00:13:31 [INFO    ] root — Debug      : True
+00:13:31 [INFO    ] root — Sensitivity: 1.0
+00:13:31 [INFO    ] root — Press  Q  in the camera window to quit.
+00:13:31 [INFO    ] root — ==================================================
+00:13:31 [INFO    ] src.hand_tracker — MediaPipe Hands initialised.
+00:13:31 [INFO    ] src.action_dispatcher — Screen: 1920×1200
+00:13:31 [INFO    ] src.action_dispatcher — Dispatcher ready. Mode: full
+00:13:32 [INFO    ] src.gesture_engine — Camera 0 opened at 640×480
+00:13:32 [INFO    ] src.gesture_engine — Capture loop started.
+00:13:34 [DEBUG   ] src.action_dispatcher — Space (pause) fired.
+00:13:34 [DEBUG   ] src.action_dispatcher — Click fired.
+00:13:35 [DEBUG   ] src.action_dispatcher — Click fired.
+00:13:35 [DEBUG   ] src.action_dispatcher — Click fired.
+00:13:36 [DEBUG   ] src.action_dispatcher — Click fired.
+00:13:37 [DEBUG   ] src.action_dispatcher — Media: prev
+00:13:49 [DEBUG   ] src.action_dispatcher — Space (pause) fired.
+00:13:52 [DEBUG   ] src.action_dispatcher — Space (pause) fired.
+00:13:54 [DEBUG   ] src.action_dispatcher — Space (pause) fired.
+00:13:55 [DEBUG   ] src.action_dispatcher — Space (pause) fired.
+00:13:57 [INFO    ] src.gesture_engine — Resources released.
+00:13:57 [INFO    ] root — Goodbye.
+00:17:03 [INFO    ] root — ==================================================
+00:17:03 [INFO    ] root —   AI Gesture-Controlled PC System  
+00:17:03 [INFO    ] root — ==================================================
+00:17:03 [INFO    ] root — Mode       : full
+00:17:03 [INFO    ] root — Camera     : 0
+00:17:03 [INFO    ] root — Debug      : True
+00:17:03 [INFO    ] root — Sensitivity: 1.0
+00:17:03 [INFO    ] root — Press  Q  in the camera window to quit.
+00:17:03 [INFO    ] root — ==================================================
+00:17:03 [INFO    ] src.hand_tracker — MediaPipe Hands initialised.
+00:17:03 [INFO    ] src.action_dispatcher — Screen: 1920×1200
+00:17:03 [INFO    ] src.action_dispatcher — Dispatcher ready. Mode: full
+00:17:03 [INFO    ] src.gesture_engine — Camera 0 opened at 640×480
+00:17:03 [INFO    ] src.gesture_engine — Capture loop started.
+00:17:05 [INFO    ] src.action_dispatcher — Screenshot → screenshots\gesture_capture_20260415_001705.png
+00:17:07 [INFO    ] src.action_dispatcher — Screenshot → screenshots\gesture_capture_20260415_001707.png
+00:17:09 [INFO    ] src.action_dispatcher — Screenshot → screenshots\gesture_capture_20260415_001709.png
+00:17:12 [INFO    ] src.action_dispatcher — Screenshot → screenshots\gesture_capture_20260415_001712.png
+00:17:14 [INFO    ] src.action_dispatcher — Screenshot → screenshots\gesture_capture_20260415_001714.png
+00:17:16 [INFO    ] src.action_dispatcher — Screenshot → screenshots\gesture_capture_20260415_001716.png
+00:17:17 [DEBUG   ] src.action_dispatcher — Space (pause) fired.
+00:17:18 [DEBUG   ] src.action_dispatcher — Space (pause) fired.
+00:17:19 [DEBUG   ] src.action_dispatcher — Space (pause) fired.
+00:17:20 [DEBUG   ] src.action_dispatcher — Space (pause) fired.
+00:17:21 [DEBUG   ] src.action_dispatcher — Click fired.
+00:17:21 [DEBUG   ] src.action_dispatcher — Click fired.
+00:17:22 [DEBUG   ] src.action_dispatcher — Click fired.
+00:17:22 [DEBUG   ] src.action_dispatcher — Space (pause) fired.
+00:17:23 [DEBUG   ] src.action_dispatcher — Click fired.
+00:17:23 [DEBUG   ] src.action_dispatcher — Click fired.
+00:17:24 [DEBUG   ] screen_brightness_control — brightness set request display None with method None
+00:17:24 [DEBUG   ] screen_brightness_control.helpers.__Cache_2699246450384 — 'windows_monitors_info_raw' not present in cache
+00:17:24 [WARNING ] screen_brightness_control.windows — exception parsing edid str for DISPLAY\LEN9125\5&23a9ee9&0&UID256_0 - EDIDParseError: parsed EDID returned invalid display name
+00:17:24 [DEBUG   ] screen_brightness_control.helpers.__Cache_2699246450384 — cache set 'windows_monitors_info_raw', expires=1
+00:17:24 [DEBUG   ] screen_brightness_control — brightness set request display None with method None
+00:17:25 [DEBUG   ] screen_brightness_control — brightness set request display None with method None
+00:17:25 [DEBUG   ] screen_brightness_control — brightness set request display None with method None
+00:17:25 [DEBUG   ] screen_brightness_control — brightness set request display None with method None
+00:17:25 [DEBUG   ] screen_brightness_control — brightness set request display None with method None
+00:17:25 [DEBUG   ] screen_brightness_control.helpers.__Cache_2699246450384 — delete expired key windows_monitors_info_raw
+00:17:25 [DEBUG   ] screen_brightness_control.helpers.__Cache_2699246450384 — 'windows_monitors_info_raw' not present in cache
+00:17:25 [WARNING ] screen_brightness_control.windows — exception parsing edid str for DISPLAY\LEN9125\5&23a9ee9&0&UID256_0 - EDIDParseError: parsed EDID returned invalid display name
+00:17:25 [DEBUG   ] screen_brightness_control.helpers.__Cache_2699246450384 — cache set 'windows_monitors_info_raw', expires=1
+00:17:26 [DEBUG   ] screen_brightness_control — brightness set request display None with method None
+00:17:26 [DEBUG   ] screen_brightness_control — brightness set request display None with method None
+00:17:27 [DEBUG   ] src.action_dispatcher — Click fired.
+00:17:30 [DEBUG   ] src.action_dispatcher — Space (pause) fired.
+00:17:31 [DEBUG   ] src.action_dispatcher — Space (pause) fired.
+00:17:35 [DEBUG   ] src.action_dispatcher — Space (pause) fired.
+00:17:36 [DEBUG   ] src.action_dispatcher — Click fired.
+00:17:37 [DEBUG   ] src.action_dispatcher — Space (pause) fired.
+00:17:37 [DEBUG   ] src.action_dispatcher — Click fired.
+00:17:48 [DEBUG   ] src.action_dispatcher — Space (pause) fired.
+00:17:49 [DEBUG   ] src.action_dispatcher — Click fired.
+00:17:49 [DEBUG   ] src.action_dispatcher — Space (pause) fired.
+00:18:55 [DEBUG   ] src.action_dispatcher — Space (pause) fired.
+00:18:56 [DEBUG   ] src.action_dispatcher — Space (pause) fired.
+00:18:57 [DEBUG   ] src.action_dispatcher — Space (pause) fired.
+00:18:58 [DEBUG   ] src.action_dispatcher — Space (pause) fired.
+00:19:00 [INFO    ] src.gesture_engine — Q pressed — exiting.
+00:19:01 [INFO    ] src.gesture_engine — Resources released.
+00:19:01 [INFO    ] root — Goodbye.
